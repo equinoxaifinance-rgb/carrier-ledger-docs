@@ -2,8 +2,8 @@
 
 Look up U.S. trucking companies and freight brokers in FMCSA public records before you book or pay them. Every fact cites the FMCSA dataset it came from.
 
-- Website: https://carrierledger.tryneverclosed.com
-- Remote MCP server (Streamable HTTP, no sign-in): `https://carrierledger.tryneverclosed.com/mcp`
+- Website: https://carrierledger.steellantern.com
+- Remote MCP server (Streamable HTTP, no sign-in): `https://carrierledger.steellantern.com/mcp`
 - Official MCP Registry name: `dev.workers.neoaethel.carrier-ledger/carrier-ledger`
 - Also listed in the Claude Connectors Directory: https://claude.ai/directory/carrier-ledger
 
@@ -28,7 +28,7 @@ VS Code / GitHub Copilot (`.vscode/mcp.json`):
   "servers": {
     "carrier-ledger": {
       "type": "http",
-      "url": "https://carrierledger.tryneverclosed.com/mcp"
+      "url": "https://carrierledger.steellantern.com/mcp"
     }
   }
 }
@@ -58,6 +58,6 @@ The MCP tools are free. On the website, watching carriers for changes is free fo
 
 ## Links
 
-- Privacy: https://carrierledger.tryneverclosed.com/privacy
-- Terms: https://carrierledger.tryneverclosed.com/terms
-- Support: https://carrierledger.tryneverclosed.com/support
+- Privacy: https://carrierledger.steellantern.com/privacy
+- Terms: https://carrierledger.steellantern.com/terms
+- Support: https://carrierledger.steellantern.com/support
