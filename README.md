@@ -1,5 +1,7 @@
 # Carrier Ledger
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-equinoxaifinance-rgb-carrier-ledger-docs-82c56c70/badge.svg)](https://www.tensorblock.co/mcp/servers/github-equinoxaifinance-rgb-carrier-ledger-docs-82c56c70)
+
 Look up U.S. trucking companies and freight brokers in FMCSA public records before you book or pay them. Every fact cites the FMCSA dataset it came from.
 
 - Website: https://carrierledger.steellantern.com
