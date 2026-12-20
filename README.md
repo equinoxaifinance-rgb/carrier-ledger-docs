@@ -1,12 +1,12 @@
-# Carrier Ledger
+# Carrier Ledger by Steel Lantern
 
 Look up U.S. trucking companies and freight brokers in FMCSA public records before you book or pay them. Every fact cites the FMCSA dataset it came from.
 
 - Website: https://carrierledger.steellantern.com
 - Remote MCP server (Streamable HTTP, no sign-in): `https://carrierledger.steellantern.com/mcp`
-- Also listed in the Claude Connectors Directory: https://claude.ai/directory/carrier-ledger
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.steel-lantern%2Fcarrier-ledger): `io.github.steel-lantern/carrier-ledger`
 
-This repository holds documentation only. It contains no server code.
+This repository contains setup instructions and the public registry entry. The service runs on Steel Lantern. If you already use the URL above, keep it. No reinstall is needed.
 
 ## Tools
 
@@ -16,7 +16,7 @@ All three tools are read-only. They never return phone numbers or email addresse
 |---|---|
 | `lookup_carrier` | Looks up one carrier or broker by USDOT number (for example `2544963`) or MC number (for example `MC-885837`). Returns operating authority, liability insurance and bond on file, suspension or revocation notices, and plain-English red flags, each with its FMCSA dataset. |
 | `check_carrier_list` | Checks up to 25 carriers or brokers at once (USDOT numbers, or up to 10 MC numbers) and returns each one's most important red flag, urgent ones first. |
-| `recent_suspension_notices` | Lists carriers and brokers FMCSA recently served an involuntary suspension notice (usually because insurance was cancelled), with the date each one takes effect. Until that date FMCSA still shows them as "Active". |
+| `recent_suspension_notices` | Lists recent suspension and revocation notices with the dates they were served and when they take effect. A notice alone does not tell you whether the carrier is still authorized today. |
 
 ## Add it to your client
 
@@ -43,7 +43,7 @@ Any other MCP client: add a remote (Streamable HTTP) server with the URL above. 
 
 ## Where the data comes from
 
-Carrier Ledger copies public FMCSA datasets published on data.transportation.gov and links each fact to its dataset. Some datasets update daily, so a record can lag FMCSA's own site by a day.
+Carrier Ledger links each fact to a public FMCSA dataset on data.transportation.gov. Publication schedules vary. Check the record date before relying on a result.
 
 ## Limits
 
@@ -53,7 +53,7 @@ Carrier Ledger copies public FMCSA datasets published on data.transportation.gov
 
 ## Pricing
 
-The MCP tools are free. On the website, watching carriers for changes is free for 5 carriers; $29 a month covers 250, with a 14-day free trial.
+All three MCP tools are free. To get alerts when a carrier's record changes, [start a watchlist or compare plans](https://carrierledger.steellantern.com/pricing). Free covers 5 carriers. Pro covers 250 and Team covers 2,000. The pricing page shows current monthly and annual rates, trial terms and usage limits.
 
 ## Links
 
