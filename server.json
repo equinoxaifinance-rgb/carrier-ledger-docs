@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.steel-lantern/carrier-ledger",
+  "title": "Carrier Ledger",
+  "description": "Check U.S. trucking carriers and freight brokers in FMCSA records: authority, insurance, notices.",
+  "version": "1.3.1",
+  "websiteUrl": "https://carrierledger.steellantern.com",
+  "repository": {
+    "url": "https://github.com/steel-lantern/carrier-ledger-docs",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://carrierledger.steellantern.com/mcp"
+    }
+  ]
+}
